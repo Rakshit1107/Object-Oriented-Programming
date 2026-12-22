@@ -2,7 +2,7 @@ import java.util.Scanner;
 class AreaParameter {
     public static void main(String args[])
     {
-            System.out.println("Rakshit Attaluri, AV.SC.UCSE26151");
+            System.out.println("Rakshit, AV.SC.UCSE26151");
             Scanner sc = new Scanner(System.in); {
             System.out.println("Enter Length And Breadth");
             System.out.print("Enter Length: ");
